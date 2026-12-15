@@ -11,13 +11,21 @@ import {
     KeyboardAvoidingView,
     Platform,
     ScrollView,
+    TouchableOpacity,
 } from 'react-native';
 import styles from '../../../styles/StyleCss';
+import { useNavigation } from '@react-navigation/native';
+import { AuthStackParamList } from '../../../navigation/AuthNavigator';
+import { NativeStackScreenProps } from '@react-navigation/native-stack';
 
-const LoginScreen = () => {
+type Props = NativeStackScreenProps<AuthStackParamList, 'Login'>;
+
+
+const LoginScreen = ({navigation}: Props) => {
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
     const [showPassword, setShowPassword] = useState(false);
+    // const navigation = useNavigation();
 
     return (
         <View style={styles.container}>
@@ -85,13 +93,11 @@ const LoginScreen = () => {
                             <Text style={styles.forgotText}>Forgot Password?</Text>
                         </Pressable>
 
-                        <Pressable
+                        <TouchableOpacity
                             style={styles.loginButton}
-                            onPress={() => {
-                                console.log('Login pressed');
-                            }}>
+                            onPress={() => navigation.navigate('MainTab')}>
                             <Text style={styles.loginButtonText}>Sign In  →</Text>
-                        </Pressable>
+                        </TouchableOpacity>
 
                         <Text style={styles.secureText}>
                             Secure billing • Manage your business

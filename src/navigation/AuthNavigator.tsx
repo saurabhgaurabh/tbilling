@@ -1,8 +1,14 @@
 import React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import LoginScreen from '../features/auth/screens/LoginScreen';
+import TabRouteNavigation from './TabRouteNavigation';
 
-const Stack = createNativeStackNavigator();
+export type AuthStackParamList = {
+    Login : undefined;
+    MainTab : undefined;
+};
+
+const Stack = createNativeStackNavigator<AuthStackParamList>();
 
 const AuthNavigator = () => {
   return (
@@ -12,6 +18,7 @@ const AuthNavigator = () => {
       }}
     >
       <Stack.Screen name="Login" component={LoginScreen} />
+      <Stack.Screen name="MainTab" component={TabRouteNavigation}/>
     </Stack.Navigator>
   );
 };
