@@ -11,7 +11,7 @@ const Stack = createNativeStackNavigator<AuthStackParamList>();
 
 const PartyStack = () => {
   return (
-    <Stack.Navigator>
+    <Stack.Navigator screenOptions={{headerShown: false}}>
         <Stack.Screen name="Party" component={PartyScreen}/>
     </Stack.Navigator>
   )

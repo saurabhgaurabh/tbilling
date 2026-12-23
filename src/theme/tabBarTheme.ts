@@ -28,8 +28,8 @@ const TabBarTheme = {
     fontWeight: '600',
     marginBottom: 2,
   },
-  activeColor: Colors.orange[500],
-  inactiveColor: Colors.neutral.gray500,
+  activeColor: Colors.navy[500],
+  inactiveColor: Colors.neutral.gray400,
   tabBarActiveBackgroundColor: 'rgba(232,90,40,0.12)',
   
 };

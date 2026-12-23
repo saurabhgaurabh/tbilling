@@ -2,15 +2,14 @@
 import React from 'react';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { View, Text } from 'react-native';
-
 import Colors from '../constants/colors';
-import DashboardScreen from '../features/dashboard/screens/DashboardScreen';
-import MenuScreen from '../features/Menus/screens/MenuScreen';
-import PartyScreen from '../features/parties/screens/PartyScreen';
+import MenuStack from './MenuStack';
 import ItemsStack from './ItemsStack';
 import MoreStack from './MoreStack';
 import TabBarTheme from '../theme/tabBarTheme';
 import { MaterialDesignIcons } from '@react-native-vector-icons/material-design-icons';
+import PartyStack from './PartyStack';
+import DashboardStack from './DashboardStack';
 
 
 const Tab = createBottomTabNavigator();
@@ -24,9 +23,9 @@ const TabRouteNavigation = () => {
         tabBarActiveTintColor: TabBarTheme.activeColor,
         tabBarInactiveTintColor: TabBarTheme.inactiveColor,
         tabBarStyle: TabBarTheme.style,
-        tabBarActiveBackgroundColor: TabBarTheme.tabBarActiveBackgroundColor
+        // tabBarActiveBackgroundColor: TabBarTheme.tabBarActiveBackgroundColor
       }}>
-      <Tab.Screen name="DashboardTab" component={DashboardScreen} options={{
+      <Tab.Screen name="DashboardTab" component={DashboardStack} options={{
         tabBarLabel: 'Dashboard',
         tabBarIcon: ({ color, focused }) => (
           <MaterialDesignIcons
@@ -36,7 +35,7 @@ const TabRouteNavigation = () => {
           />
         ),
       }} />
-      <Tab.Screen name="Party" component={PartyScreen} options={{
+      <Tab.Screen name="Party" component={PartyStack} options={{
         tabBarLabel: 'Paries',
         tabBarIcon: ({ color, size, focused }) => (
           <MaterialDesignIcons
@@ -46,7 +45,7 @@ const TabRouteNavigation = () => {
           />
         ),
       }} />
-      <Tab.Screen name="Profile" component={MenuScreen} options={{
+      <Tab.Screen name="Menu" component={MenuStack} options={{
         tabBarLabel: 'Menu',
         tabBarIcon: ({ color, size, focused }) => (
           <MaterialDesignIcons
