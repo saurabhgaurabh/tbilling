@@ -9,6 +9,9 @@ import MenuScreen from '../features/Menus/screens/MenuScreen';
 import PartyScreen from '../features/parties/screens/PartyScreen';
 import ItemsStack from './ItemsStack';
 import MoreStack from './MoreStack';
+import TabBarTheme from '../theme/tabBarTheme';
+import { Shadow } from '../theme/shadows';
+
 
 const Tab = createBottomTabNavigator();
 
@@ -16,20 +19,12 @@ const TabRouteNavigation = () => {
   return (
     <Tab.Navigator
       screenOptions={{
-        headerShown: false,
-        tabBarActiveTintColor: Colors.orange[500],
-        tabBarInactiveTintColor: Colors.neutral.gray500,
-        tabBarStyle: {
-          backgroundColor: Colors.neutral.white,
-          height: 65,
-          paddingBottom: 8,
-          paddingTop: 8,
-          borderTopColor: Colors.neutral.gray200,
-        },
-        tabBarLabelStyle: {
-          fontSize: 11,
-          fontWeight: '600',
-        },
+        headerShown: false, 
+        tabBarHideOnKeyboard: true,
+        tabBarActiveTintColor: TabBarTheme.activeColor,
+        tabBarInactiveTintColor: TabBarTheme.inactiveColor,
+        tabBarStyle: TabBarTheme.style,
+        tabBarActiveBackgroundColor: TabBarTheme.tabBarActiveBackgroundColor
       }}>
       <Tab.Screen name="DashboardTab" component={DashboardScreen} options={{tabBarLabel: 'Dashboard'}}/>
       <Tab.Screen name="Party" component={PartyScreen} options={{ tabBarLabel: 'Paries'}}/>
