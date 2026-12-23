@@ -2,7 +2,6 @@ import Colors from '../constants/colors';
 
 const TabBarTheme = {
   height: 72,
-
   style: {
     position: 'absolute',
     left: 16,
@@ -20,7 +19,7 @@ const TabBarTheme = {
       height: 12,
     },
     shadowOpacity: 0.08,
-    shadowRadius: 20,
+    shadowRadius: 50,
     paddingTop: 8,
     paddingBottom: 10,
   },
