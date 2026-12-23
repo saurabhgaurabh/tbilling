@@ -1,20 +1,19 @@
 import { View, Text } from 'react-native'
 import React from 'react'
 import { createNativeStackNavigator } from '@react-navigation/native-stack'
-import profileScreen from '../features/profile/screens/profileScreen'
+import AddItemsScreen from '../features/Items/screens/AddItemsScreen';
 
 export type AuthStackParamList = {
-    Profile: undefined;
+    Items: undefined;
 };
-
 const Stack = createNativeStackNavigator<AuthStackParamList>();
 
-const ProfileStack = () => {
+const ItemsStack = () => {
   return (
-   <Stack.Navigator>
-        <Stack.Screen name="Profile" component={profileScreen}/>
+   <Stack.Navigator screenOptions={{ headerShown: false}}>
+        <Stack.Screen name="Items" component={AddItemsScreen}/>
    </Stack.Navigator>
   )
 }
 
-export default ProfileStack
+export default ItemsStack

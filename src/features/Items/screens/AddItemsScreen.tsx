@@ -1,12 +1,12 @@
 import { View, Text } from 'react-native'
 import React from 'react'
 
-const profileScreen = () => {
+const AddItemsScreen = () => {
   return (
     <View>
-      <Text>profileScreen</Text>
+      <Text>AddItemsScreen</Text>
     </View>
   )
 }
 
-export default profileScreen
+export default AddItemsScreen

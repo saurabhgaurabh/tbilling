@@ -1,7 +1,7 @@
 import { View, Text } from 'react-native'
 import React from 'react'
 import { createNativeStackNavigator } from '@react-navigation/native-stack'
-import PartyScreen from '../features/parties/PartyScreen';
+import PartyScreen from '../features/parties/screens/PartyScreen';
 
 export type AuthStackParamList = {
     Party: undefined;

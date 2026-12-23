@@ -5,8 +5,10 @@ import {View, Text} from 'react-native';
 
 import Colors from '../constants/colors';
 import DashboardScreen from '../features/dashboard/screens/DashboardScreen';
-import profileScreen from '../features/profile/screens/profileScreen';
-import PartyScreen from '../features/parties/PartyScreen';
+import MenuScreen from '../features/Menus/screens/MenuScreen';
+import PartyScreen from '../features/parties/screens/PartyScreen';
+import ItemsStack from './ItemsStack';
+import MoreStack from './MoreStack';
 
 const Tab = createBottomTabNavigator();
 
@@ -29,9 +31,11 @@ const TabRouteNavigation = () => {
           fontWeight: '600',
         },
       }}>
-      <Tab.Screen name="DashboardTab" component={DashboardScreen} options={{title: 'Dashboard', tabBarLabel: 'Dashboard'}}/>
-      <Tab.Screen name="Profile" component={profileScreen} options={{title: 'Profile', tabBarLabel: 'Profile'}}/>
-      <Tab.Screen name="Party" component={PartyScreen} options={{title: 'Party', tabBarLabel: 'Party'}}/>
+      <Tab.Screen name="DashboardTab" component={DashboardScreen} options={{tabBarLabel: 'Dashboard'}}/>
+      <Tab.Screen name="Party" component={PartyScreen} options={{ tabBarLabel: 'Paries'}}/>
+      <Tab.Screen name="Profile" component={MenuScreen} options={{tabBarLabel: 'Menu'}}/>
+      <Tab.Screen name="Items" component={ItemsStack} options={{ tabBarLabel: 'Item'}}/>
+      <Tab.Screen name="More" component={MoreStack} options={{ tabBarLabel: 'More'}}/>
     </Tab.Navigator>
   );
 };
