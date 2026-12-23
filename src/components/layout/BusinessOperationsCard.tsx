@@ -7,14 +7,16 @@ import {
 } from 'react-native';
 import { MaterialDesignIcons } from '@react-native-vector-icons/material-design-icons';
 import Colors from '../../constants/colors';
+import styles from '../../styles/StyleCss';
 const { height, width } = Dimensions.get('window');
+
 
 const BusinessOperationsCard = () => {
     return (
-        <View style={styles.container}>
+        <View style={styles.businessCardcontainer}>
 
             {/* Header */}
-            <View style={styles.header}>
+            <View style={styles.bscardheader}>
                 <Text style={styles.title}>
                     Business Operations
                 </Text>
@@ -111,125 +113,3 @@ const BusinessOperationsCard = () => {
 
 export default BusinessOperationsCard;
 
-const styles = StyleSheet.create({
-    container: {
-        backgroundColor: '#fff',
-        marginHorizontal: 12,
-        marginTop: 15,
-        borderRadius: 15,
-        padding: 12,
-        elevation: 3,
-    },
-
-    header: {
-        flexDirection: 'row',
-        justifyContent: 'space-between',
-        alignItems: 'center',
-        marginBottom: 12,
-    },
-
-    title: {
-        fontSize: 15,
-        fontWeight: '700',
-        color: '#2D2F33',
-    },
-
-    filterBtn: {
-        flexDirection: 'row',
-        alignItems: 'center',
-        backgroundColor: '#F3F4F6',
-        paddingHorizontal: 10,
-        paddingVertical: 6,
-        borderRadius: 8,
-    },
-
-    filterText: {
-        fontSize: 11,
-        marginRight: 5,
-        color: '#2D2F33',
-    },
-
-    contentRow: {
-        flexDirection: 'row',
-    },
-
-    saleCard: {
-        backgroundColor: '#e5f0dd',
-        borderRadius: 15,
-        justifyContent: 'center',
-        alignItems: 'center',
-        marginRight: 10,
-        paddingVertical: 20,
-    },
-
-    purchaseCard: {
-        backgroundColor: '#edfcd3',
-        borderRadius: 15,
-        padding: 12,
-        marginBottom: 10,
-    },
-
-    expenseCard: {
-        borderRadius: 15,
-        padding: 12,
-        backgroundColor: '#faf0df',
-    },
-
-    iconCircleYellow: {
-        width: width * 0.11,
-        height: height * 0.05,
-        borderRadius: 19,
-        backgroundColor: '#c3d69d',
-        justifyContent: 'center',
-        alignItems: 'center',
-        marginBottom: 10,
-    },
-
-    iconCircleBlue: {
-        width: 34,
-        height: 34,
-        borderRadius: 18,
-        backgroundColor: '#d8f3aa',
-        justifyContent: 'center',
-        alignItems: 'center',
-    },
-
-    iconCircleRed: {
-        width: 34,
-        height: 34,
-        borderRadius: 18,
-        backgroundColor: '#f7daa9',
-        justifyContent: 'center',
-        alignItems: 'center',
-    },
-
-    cardTitle: {
-        fontSize: 13,
-        color: '#2D2F33',
-        marginBottom: 6,
-    },
-
-    amount: {
-        fontSize: 22,
-        fontWeight: '700',
-        color: '#2D2F33',
-    },
-
-    smallTitle: {
-        fontSize: 12,
-        color: '#2D2F33',
-    },
-
-    smallAmount: {
-        fontSize: 15,
-        fontWeight: '700',
-        color: '#2D2F33',
-        marginTop: 4,
-    },
-
-    row: {
-        flexDirection: 'row',
-        justifyContent: 'space-between',
-        alignItems: 'center',
-    },
-});
