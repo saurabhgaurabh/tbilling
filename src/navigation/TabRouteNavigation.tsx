@@ -4,14 +4,10 @@ import {createBottomTabNavigator} from '@react-navigation/bottom-tabs';
 import {View, Text} from 'react-native';
 
 import Colors from '../constants/colors';
+import DashboardScreen from '../features/dashboard/screens/DashboardScreen';
 
 const Tab = createBottomTabNavigator();
 
-const DashboardScreen = () => (
-  <View style={{flex: 1, justifyContent: 'center', alignItems: 'center'}}>
-    <Text>Dashboard Screen</Text>
-  </View>
-);
 
 const CustomersScreen = () => (
   <View style={{flex: 1, justifyContent: 'center', alignItems: 'center'}}>
