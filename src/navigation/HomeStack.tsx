@@ -7,7 +7,6 @@ export type AuthStackParamList = {
     Dashboard: undefined;
 };
 
-
 const Stack = createNativeStackNavigator<AuthStackParamList>();
 
 const HomeStack = () => {
