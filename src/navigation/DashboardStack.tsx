@@ -11,7 +11,7 @@ const Stack = createNativeStackNavigator<AuthStackParamList>();
 
 const DashboardStack = () => {
   return (
-   <Stack.Navigator screenOptions={{headerShown: false}}>
+   <Stack.Navigator screenOptions={{headerShown: false}} >
       <Stack.Screen name="Dashboard" component={DashboardScreen}/>
    </Stack.Navigator>
   )

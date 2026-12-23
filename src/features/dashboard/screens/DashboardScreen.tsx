@@ -5,23 +5,27 @@ import AppStatusBar from '../../../components/common/AppStatusBar'
 import HeaderSection from '../../../components/layout/HeaderSection'
 import BusinessOperationsCard from '../../../components/layout/BusinessOperationsCard'
 
+
 const DashboardScreen = () => {
   return (
     <>
-      <AppStatusBar>
-        <View >
-           <HeaderSection companyName="TechNest Billing"
-                financialYear={`${new Date().getFullYear()}-${new Date().getFullYear() + 1}`} />
-              <ScrollView showsVerticalScrollIndicator={false} >
-                <BusinessOperationsCard />
-                {/* <QuickActionSection /> */}
-                {/* <BannerSection /> */}
-                {/* <MainLogo /> */}
-                {/* <LiveClock /> */}
-                {/* <CompanyRights/> */}
-            </ScrollView>
+    <View style={{ backgroundColor: Colors.navy[100], }}>
+      {/* <AppStatusBar> */}
+        <View 
+        >
+          <HeaderSection companyName="TechNest Billing"
+            financialYear={`${new Date().getFullYear()}-${new Date().getFullYear() + 1}`} />
+          <ScrollView showsVerticalScrollIndicator={false} >
+            <BusinessOperationsCard />
+            {/* <QuickActionSection /> */}
+            {/* <BannerSection /> */}
+            {/* <MainLogo /> */}
+            {/* <LiveClock /> */}
+            {/* <CompanyRights/> */}
+          </ScrollView>
         </View>
-      </AppStatusBar>
+      {/* </AppStatusBar> */}
+      </View>
     </>
   )
 }

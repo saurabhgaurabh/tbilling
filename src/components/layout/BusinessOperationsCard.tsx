@@ -1,115 +1,47 @@
 import React from 'react';
-import {
-    View,
-    Text,
-    StyleSheet,
-    TouchableOpacity, Image, Dimensions
-} from 'react-native';
-import { MaterialDesignIcons } from '@react-native-vector-icons/material-design-icons';
-import Colors from '../../constants/colors';
-import styles from '../../styles/StyleCss';
-const { height, width } = Dimensions.get('window');
+import { View } from 'react-native';
+import SectionHeader from '../common/SectionHeader';
+import DashboardCard from '../cards/DashboardCard';
+import MetricCard from '../cards/MetrialCard';
+import dashboard from '../../styles/dashboard';
 
 
 const BusinessOperationsCard = () => {
+
     return (
-        <View style={styles.businessCardcontainer}>
-
-            {/* Header */}
-            <View style={styles.bscardheader}>
-                <Text style={styles.title}>
-                    Business Operations
-                </Text>
-
-                <TouchableOpacity style={styles.filterBtn}>
-                    <Text style={styles.filterText}>
-                        Current month
-                    </Text>
-
-                    <MaterialDesignIcons
-                        name="menu"
-                        size={24}
-                        color={Colors.neutral.gray700}
-                    />
-                </TouchableOpacity>
-            </View>
-
-            {/* Content */}
-            <View style={styles.contentRow}>
-
-                {/* Total Sale */}
-                <View style={[styles.saleCard, { flex: 1 }]}>
-                    <View style={styles.iconCircleYellow}>
-                        <MaterialDesignIcons
-                            name="file-document-outline"
-                            size={24}
-                            color="#97B45E"
-                        />
-                    </View>
-
-                    <Text style={styles.cardTitle}>
-                        Total Sale
-                    </Text>
-
-                    <Text style={styles.amount}>
-                        ₹ 0.00
-                    </Text>
-                </View>
-
-                {/* Right Side */}
+        <View style={dashboard.businessContainer}>
+            <SectionHeader
+                title="Business Operations"
+                actionText="Current Month"
+            />
+            <View style={dashboard.contentRow}>
+                <DashboardCard
+                    title="Total Sale"
+                    amount="₹ 0.00"
+                    icon="file-document-outline"
+                    iconColor="#97B45E"
+                    backgroundColor="#DDEFC9"
+                />
                 <View style={{ flex: 1 }}>
-
-                    {/* Purchase */}
-                    <View style={styles.purchaseCard}>
-                        <View style={styles.row}>
-                            <View>
-                                <Text style={styles.smallTitle}>
-                                    Total Purchase
-                                </Text>
-
-                                <Text style={styles.smallAmount}>
-                                    ₹ 0.00
-                                </Text>
-                            </View>
-
-                            <View style={styles.iconCircleBlue}>
-                                <MaterialDesignIcons
-                                    name="cart-outline"
-                                    size={22}
-                                    color="#91da15"
-                                />
-                            </View>
-                        </View>
-                    </View>
-
-                    {/* Expense */}
-                    <View style={styles.expenseCard}>
-                        <View style={styles.row}>
-                            <View>
-                                <Text style={styles.smallTitle}>
-                                    Total Expenses
-                                </Text>
-
-                                <Text style={styles.smallAmount}>
-                                    ₹ 0.00
-                                </Text>
-                            </View>
-
-                            <View style={styles.iconCircleRed}>
-                                <MaterialDesignIcons
-                                    name="trending-up"
-                                    size={22}
-                                    color={Colors.orange[500]}
-                                />
-                            </View>
-                        </View>
-                    </View>
+                    <MetricCard
+                        title="Total Purchase"
+                        amount="₹ 0.00"
+                        icon="cart-outline"
+                        iconColor="#7DBA28"
+                        backgroundColor="#E8F8D7"
+                    />
+                    <MetricCard
+                        title="Total Expenses"
+                        amount="₹ 0.00"
+                        icon="trending-up"
+                        iconColor="#F39C12"
+                        backgroundColor="#FFF3DA"
+                    />
                 </View>
             </View>
-
         </View>
-    );
-};
+    )
+
+}
 
 export default BusinessOperationsCard;
-
