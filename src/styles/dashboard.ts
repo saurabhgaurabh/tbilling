@@ -1,5 +1,6 @@
-import { StyleSheet } from 'react-native';
+import { Dimensions, StyleSheet } from 'react-native';
 import Colors from '../constants/colors';
+const { height, width } = Dimensions.get('window');
 
 const dashboard = StyleSheet.create({
 
@@ -8,8 +9,8 @@ const dashboard = StyleSheet.create({
   // ==========================
 
   businessContainer: {
-    backgroundColor: Colors.neutral.white,
-    marginHorizontal: 16,
+    backgroundColor: Colors.neutral.gray200,
+    marginHorizontal: 10,
     marginTop: 16,
     borderRadius: 18,
     padding: 16,
@@ -42,7 +43,7 @@ const dashboard = StyleSheet.create({
 
   contentRow: {
     flexDirection: 'row',
-    gap: 12,
+    gap: 15,
   },
 
   rightColumn: {
@@ -146,6 +147,41 @@ const dashboard = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
+  },
+  grid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'space-between',
+  },
+  card: {
+    width: '23%',
+    alignItems: 'center',
+    marginBottom: 18,
+
+  },
+
+  QuickIconContainer: {
+    width: width * 0.15,
+    height: 55,
+    borderRadius: 10,
+    justifyContent: 'center',
+    alignItems: 'center',
+    borderWidth: 1,
+    borderColor: '#D1D5DB',
+  },
+  itemImage: {
+    width: width * 0.09,
+    height: height * 0.045,
+    resizeMode: 'contain',
+    borderRadius: 6,
+    tintColor: '#7FA36B'
+  },
+  QuickTitle: {
+    marginTop: 8,
+    fontSize: 12,
+    textAlign: 'center',
+    color: Colors.navy[800],
+    fontWeight: '500',
   },
 
 });

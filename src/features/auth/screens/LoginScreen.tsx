@@ -10,14 +10,9 @@ import {
   ScrollView,
   TouchableOpacity,
 } from 'react-native';
-
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
-import { MaterialDesignIcons } from '@react-native-vector-icons/material-design-icons';
-
 import { AuthStackParamList } from '../../../navigation/AuthNavigator';
-
 import Colors from '../../../constants/colors';
-
 import layout from '../../../styles/layout';
 import forms from '../../../styles/forms';
 import buttons from '../../../styles/buttons';

@@ -1,21 +1,21 @@
-import { StyleSheet } from 'react-native';
+import { Dimensions, StyleSheet } from 'react-native';
 import Colors from '../constants/colors';
+const {width, height} = Dimensions.get('window')
 
 const cards = StyleSheet.create({
 
   dashboardCard: {
-    backgroundColor: Colors.neutral.white,
+    backgroundColor: Colors.neutral.gray200,
     borderRadius: 16,
-    padding: 16,
-    elevation: 3,
+    padding: 25,
+    elevation: 8,
   },
   // Small Metric Card (Purchase / Expense)
   metricCard: {
-    backgroundColor: Colors.neutral.white,
+    backgroundColor: Colors.neutral.gray200,
     borderRadius: 16,
-    padding: 14,
+    padding: 10,
     marginBottom: 12,
-
     shadowColor: '#000',
     shadowOffset: {
       width: 0,
@@ -23,7 +23,7 @@ const cards = StyleSheet.create({
     },
     shadowOpacity: 0.08,
     shadowRadius: 4,
-    elevation: 3,
+    elevation: 8,
   },
 
   // Large Icon

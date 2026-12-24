@@ -12,8 +12,7 @@ const DashboardScreen = () => {
     <>
       <View style={{ backgroundColor: Colors.navy[100], }}>
         {/* <AppStatusBar> */}
-        <View
-        >
+        <View>
           <HeaderSection companyName="TechNest Billing"
             financialYear={`${new Date().getFullYear()}-${new Date().getFullYear() + 1}`} />
           <ScrollView showsVerticalScrollIndicator={false} >
